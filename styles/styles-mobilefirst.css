@@ -192,6 +192,7 @@ header {
         max-width: calc(100vw - 50px);
         width: 100%;
         background-color: white;
+        min-height: 100vh;
 
         @media (width > 81.25rem) {
             display: none;
@@ -203,6 +204,12 @@ header {
 
         .off-canvas-container {
             padding: 2rem 3rem;
+
+            nav {
+                display: flex;
+                flex-direction: column;
+                gap: 1rem;
+            }
         }
     }
 }
