@@ -200,6 +200,10 @@ header {
         &.active {
             transform: translateX(0);
         }
+
+        .off-canvas-container {
+            padding: 2rem 3rem;
+        }
     }
 }
 
