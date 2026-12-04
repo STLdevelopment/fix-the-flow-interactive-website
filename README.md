@@ -15,7 +15,7 @@ Link naar tekenmethodes pagina: https://stldevelopment.github.io/all-human-acces
 ## Kenmerken
 De website is ontwikkeld met HTML, CSS en JavaScript.
 
-De JavaScript is toegepast op de mobiele weergave in de vorm van het hamburgermenu.
+De JavaScript is toegepast op de mobiele weergave in de vorm van het hamburgermenu. Zie https://stldevelopment.github.io/fix-the-flow-interactive-website/tekenmethodes-mobilefirst.html.
 
 Veranderingen die gemaakt zijn naar aanleiding van de WCAG richtlijnen zijn:
  * Minimale font groottes op teksten/knoppen
