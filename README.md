@@ -13,7 +13,9 @@ De 'Tekenmethodes' pagina heeft de hoogste prioriteit ontvangen voor de ontwikke
 Link naar tekenmethodes pagina: https://stldevelopment.github.io/all-human-accessible-website/tekenmethodes.html
 
 ## Kenmerken
-De website is ontwikkeld met HTML en CSS, waarbij JavaScript uiteindelijk nog toegepast zal worden.
+De website is ontwikkeld met HTML, CSS en JavaScript.
+
+De JavaScript is toegepast op de mobiele weergave in de vorm van het hamburgermenu.
 
 Veranderingen die gemaakt zijn naar aanleiding van de WCAG richtlijnen zijn:
  * Minimale font groottes op teksten/knoppen

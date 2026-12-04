@@ -151,6 +151,8 @@ header {
         }
 
         .menu-icon {
+            border: unset;
+
             @media (width > 81.25rem) {
                 display: none;
             }
