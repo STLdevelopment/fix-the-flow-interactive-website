@@ -380,7 +380,7 @@ header {
             }
 
             label {
-                padding: unset;
+                padding: 1.5rem 1.25rem;
                 background-color: unset;
                 outline: unset;
                 display: flex;
@@ -395,16 +395,11 @@ header {
                     padding: unset;
                 }
 
-                &:has(input:checked) {
-                    order: -1;
-                }
-
                 &:has(input:checked),
                 &:hover {
                     background-color: var(--color-secondary);
                     color: white;
                     border-radius: 20px;
-                    padding: 1.5rem 1.25rem;
                     transition: var(--transition);
 
                     img {
