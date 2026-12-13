@@ -304,55 +304,22 @@ header {
         margin-top: 4rem;
     }
 
-    .filtergroup.filtergroup {
-        display: flex;
-        justify-content: space-between;
-        gap: 2.5rem;
 
-        input[type="search"] {
-            width: 100%;
-            border: 1px solid #D1D0DB;
-            padding: .75rem 1.25rem .75rem 3rem;
-            background-image: url('../assets/icons/Zoeken-icoon.svg');
-            background-size: 1rem;
-            background-repeat: no-repeat;
-            background-position: 1rem center;
+    input[type="search"] {
+        width: 100%;
+        border: 1px solid #D1D0DB;
+        padding: .75rem 1.25rem .75rem 3rem;
+        background-image: url('../assets/icons/Zoeken-icoon.svg');
+        background-size: 1rem;
+        background-repeat: no-repeat;
+        background-position: 1rem center;
 
-            &::placeholder {
-                color: var(--color-secondary);
-            }
-
-            label {
-                background-color: unset;
-            }
+        &::placeholder {
+            color: var(--color-secondary);
         }
 
         label {
-            padding: 0;
-            outline: unset;
-            display: inline-flex;
-            background-color: transparent;
-            cursor: pointer;
-
-            svg {
-                width: 4rem;
-                aspect-ratio: 1;
-
-                circle {
-                    fill: var(--color-secondary);
-                }
-
-                path {
-                    stroke: #FFF;
-                }
-            }
-
-            input[type="checkbox"] {
-                appearance: none;
-                border: unset;
-                outline: unset;
-                padding: unset;
-            }
+            background-color: unset;
         }
     }
 
@@ -418,20 +385,6 @@ header {
             }
         }
     }
-}
-
-.filter-section:has(#showCategories:not(:checked)) .categoryItems {
-    pointer-events: none;
-    max-height: 0px;
-    margin-top: unset;
-    transition: var(--transition);
-}
-
-.filter-section:has(#showCategories:checked) .categoryItems {
-    pointer-events: unset;
-    max-height: 100vh;
-    transition: var(--transition);
-    --transition-duration: 1s;
 }
 
 .masonry-section {
