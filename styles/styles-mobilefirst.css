@@ -335,7 +335,8 @@ header {
         }
 
         li {
-list-style-type: '';
+            list-style-type: '';
+            text-align: center;
 
             &:first-child {
                 grid-column: 1/-1;
@@ -343,6 +344,10 @@ list-style-type: '';
 
             img {
                 width: 100%;
+            }
+
+            a {
+                color: var(--color-secondary);
             }
         }
     }
